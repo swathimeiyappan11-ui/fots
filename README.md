@@ -4,10 +4,10 @@
 Order tracking system built using FastAPI.
 
 ## Features
-- Create order
-- Update order
-- Delete order
-- View order
+- Create orders
+- Update orders
+- Delete orders
+- View orders
 
 ## Instanllation
 
